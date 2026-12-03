@@ -30,7 +30,7 @@ const weiterbildungen = defineCollection({
     enddatum: z.coerce.date().optional(), // steuert das Ausgrauen abgelaufener Kurse
     ort: z.string(),
     format: z.enum(['praesenz', 'online', 'hybrid']).default('praesenz'),
-    preisChf: z.number().max(400),     // harte Budgetgrenze
+    preisChf: z.number().max(450),     // Richtwert 400, bis 450 nur auf Entscheid des Menschen
     featured: z.boolean().default(false),
   }),
 });

@@ -70,7 +70,7 @@ Niemals Personen-, Teilnehmenden- oder Evaluationsdaten in dieses Repo schreiben
 - **Weiterbildung** (`src/content/weiterbildungen/*.md`): titel, anbieter, bereich
   (`berufsintegration|bildung|beratung`), ausgabe (Slug), url (Kursseite),
   datumLabel, enddatum (ISO, optional), ort, format (`praesenz|online|hybrid`),
-  preisChf (max 400), featured (bool). Body = Beschreibung.
+  preisChf (max 450, siehe Budget), featured (bool). Body = Beschreibung.
 - **Modulimpuls** (`src/content/module/*.md`): titel, ausgabe, kategorie
   (`gesellschaft-schweiz|psychologie-gesundheit|beruf-alltag|technik-jugendkultur`),
   teaser, warum[], zugaenge[3–5], verbindungen[], quellen[2–4 {label,url}].
@@ -89,8 +89,9 @@ Abgelaufene Kurse müssen nicht manuell gepflegt werden: Ist `enddatum`
 
 ## Auswahlregeln Weiterbildungen
 
-- **Budget – harte Grenze:** Kurskosten höchstens **CHF 400 pro Person**. Alles
-  darüber wird ausgeschlossen. Gelten unterschiedliche Preise (Mitglied/Nichtmitglied),
+- **Budget:** Kurskosten höchstens **CHF 400 pro Person**. Einzelne Kurse bis
+  **CHF 450** nur, wenn der Mensch sie ausdrücklich wählt (Entscheid Dezember 2026);
+  alles darüber wird ausgeschlossen. Gelten unterschiedliche Preise (Mitglied/Nichtmitglied),
   zählt der höhere. Keine mehrtägigen Kurse, CAS oder Lehrgänge.
 - **Format:** eintägige Kurse, Halbtageskurse, kurze Webinare oder Reihen aus zwei
   bis drei Terminen.
