@@ -75,14 +75,14 @@ Stand 2026-12-03:
 | Erfolgreich Lernen: Motivation | HfH | Gewählt | — |
 | Leistungsdefizite in der Lehre | WBZ Kanton Luzern | Gewählt | kostenlos |
 | KI im Ausbildungsalltag | WBZ Kanton Luzern | Gewählt | kostenlos, einziges KI-Angebot |
-| Welche Massnahmen wirken bei ADHS? | HfH | Gewählt | Schwerpunkt ist Literaturrecherche; vor dem Merge nochmals prüfen |
+| Sprachsensibilität | PH Luzern | Gewählt | — |
 | Hürden überwinden, Bildungswege sichern | SDBB | Gewählt | — |
 | Psychische und psychosoziale Probleme in der Lehre | WBZ Kanton Luzern | Gewählt | kostenlos |
 | Wenn Denk- und Verhaltensmuster die Beratung beeinträchtigen | SDBB | Gewählt | — |
 | Verständigung in Leichter Sprache | Arbeitsintegration Schweiz | Gewählt | CHF 430, bewusste Ausnahme; ersetzt den Nachteilsausgleich |
 | Embodiment | SDBB | Gewählt | fünfter SDBB-Kurs, bewusste Ausnahme |
 | Grundlagen und Praxis Nachteilsausgleich | HfH | Kurs abgelehnt | Thema bleibt offen |
-| Sprachsensibilität | PH Luzern | Kurs abgelehnt | gegen LeJA getauscht; Thema bleibt offen |
+| Welche Massnahmen wirken bei ADHS? | HfH | Kurs abgelehnt | Schwerpunkt ist Literaturrecherche, nicht Förderung; Thema ADHS bleibt offen |
 | Webinar Path2Work | Arbeitsintegration Schweiz | Kurs abgelehnt | Stellensuche statt Lehrstelle; zudem ausgebucht |
 | Psychische Belastungen von Teilnehmenden | Arbeitsintegration Schweiz | Ausgebucht | war gewählt; Thema bleibt offen |
 
