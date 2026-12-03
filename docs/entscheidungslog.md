@@ -36,6 +36,16 @@ Stand 2026-07-12:
   Abgleich mit der internen Themenliste (siehe unten), keine gebuchten Themen doppeln.
 
 
+Stand 2026-12-03:
+- **Zuteilung nach Teamaufgabe, strikt getrennt:** Beratung = Psychisches, Privates,
+  schulische Probleme im Hintergrund, Kontakt zu zuweisenden Stellen (Jugend-RAV, Soziale
+  Dienste). Bildung & Lehrbegleitung = Lernen, Motivation, Konzentration, Didaktik, auch bei
+  ADHS oder Autismus. Berufsintegration = Berufswahl, Bewerbung, Schnupperlehre, Arbeitgebende.
+- **Berufsintegration:** Es geht um Lehrstellen, nicht um allgemeine Stellensuche.
+- **Menge:** Bildung & Lehrbegleitung darf sechs Kurse haben, weil es zwei Teams sind.
+- **Budget:** Einzelne Kurse bis CHF 450 sind möglich, wenn der Mensch sie ausdrücklich wählt.
+
+
 ## Weiterbildungen
 
 ### Ausgabe 2026-07
@@ -53,6 +63,30 @@ Stand 2026-07-12:
 | Angst im Schulalltag | HfH | Kurs abgelehnt | im Tausch raus; Thema bleibt offen |
 
 
+### Ausgabe 2026-12
+| Kurs | Anbieter | Status | Bemerkung |
+|---|---|---|---|
+| Bewerbungen professionell begleiten | SDBB | Gewählt | — |
+| Lösungsorientiertes Berufswahl-Coaching mit Jugendlichen | SDBB | Gewählt | — |
+| Menschen mit ASS-Diagnose | ifa | Gewählt | — |
+| Migrationssensibles Jobcoaching | Arbeitsintegration Schweiz | Gewählt | CHF 430, bewusste Ausnahme |
+| ADHS im Jugendalter: Lerntraining LeJA | HfH | Gewählt | vier kurze Termine, bewusste Ausnahme |
+| Entwicklung und Verhalten | PH Luzern | Gewählt | — |
+| Erfolgreich Lernen: Motivation | HfH | Gewählt | — |
+| Leistungsdefizite in der Lehre | WBZ Kanton Luzern | Gewählt | kostenlos |
+| KI im Ausbildungsalltag | WBZ Kanton Luzern | Gewählt | kostenlos, einziges KI-Angebot |
+| Welche Massnahmen wirken bei ADHS? | HfH | Gewählt | Schwerpunkt ist Literaturrecherche; vor dem Merge nochmals prüfen |
+| Hürden überwinden, Bildungswege sichern | SDBB | Gewählt | — |
+| Psychische und psychosoziale Probleme in der Lehre | WBZ Kanton Luzern | Gewählt | kostenlos |
+| Wenn Denk- und Verhaltensmuster die Beratung beeinträchtigen | SDBB | Gewählt | — |
+| Verständigung in Leichter Sprache | Arbeitsintegration Schweiz | Gewählt | CHF 430, bewusste Ausnahme; ersetzt den Nachteilsausgleich |
+| Embodiment | SDBB | Gewählt | fünfter SDBB-Kurs, bewusste Ausnahme |
+| Grundlagen und Praxis Nachteilsausgleich | HfH | Kurs abgelehnt | Thema bleibt offen |
+| Sprachsensibilität | PH Luzern | Kurs abgelehnt | gegen LeJA getauscht; Thema bleibt offen |
+| Webinar Path2Work | Arbeitsintegration Schweiz | Kurs abgelehnt | Stellensuche statt Lehrstelle; zudem ausgebucht |
+| Psychische Belastungen von Teilnehmenden | Arbeitsintegration Schweiz | Ausgebucht | war gewählt; Thema bleibt offen |
+
+
 ## Ressourcen (Fachimpulse)
 
 ### Ausgabe 2026-07
@@ -63,6 +97,16 @@ Stand 2026-07-12:
 | Bildungsbericht Schweiz 2026 | SKBF \| CSRE | Veröffentlicht |
 | Kompetent?! Ein Bildungspodcast | Prof. Yves Karlen | Veröffentlicht |
 | Nationaler Gesundheitsbericht 2025 | Obsan | Veröffentlicht |
+
+
+### Ausgabe 2026-12
+| Ressource | Quelle | Status |
+|---|---|---|
+| Lehrstellenmarkt im Wandel | EHB | Gewählt |
+| Angst hat viele Farben | HfH | Gewählt |
+| Junge Menschen mit psychischen Belastungen: Impulse für die IV | CHSS / BFH | Gewählt |
+| Meine Lehre – Meine Rechte | Travail.Suisse | Gewählt |
+| Podcast «in Arbeit» | ifa | Gewählt |
 
 
 ## Module – Themenabgleich
